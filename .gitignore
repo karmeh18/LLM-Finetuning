@@ -1,0 +1,16 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+outputs/
+*.pt
+evaluation_results.txt
+.DS_Store
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+data/train.csv
+data/val.csv
+data/test.csv
